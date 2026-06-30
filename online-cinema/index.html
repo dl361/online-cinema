@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ua">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн-Кінотеатр</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <h1 class="logo">
+    <img src="https://abrakadabra.fun/uploads/posts/2022-03/1646166897_26-abrakadabra-fun-p-kinolenta-na-prozrachnom-fone-38.png" alt="" class="logo-img">
+    <span>Online Cinema</span>
+    </h1>
+
+
+    <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="login.html">Увійти</a>
+        <a href="register.html">Реєстрація</a>
+    </div>
+
+    <div class="filters">
+    <input type="text" id="searchInput" placeholder="Пошук фільму...">
+    </div>
+
+
+    <div class="user-info" id="userInfo">
+        <span id="userName">Гість</span>
+        <button id="logoutBtn">Вийти</button>
+    </div>
+</nav>
+
+
+    <main id="app">
+        <h2>Каталог фільмів</h2>
+        <div class="movies-container" id="moviesContainer">
+        </div>
+    </main>
+
+
+    <script src="app.js"></script>
+</html>
